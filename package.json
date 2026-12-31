@@ -1,0 +1,32 @@
+{
+  "name": "techdocs-classic-edition",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.18.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "check": "tsc --noEmit",
+    "build": "vite build && esbuild scripts/prerender.tsx --bundle --platform=node --packages=external --format=esm --jsx=automatic --loader:.css=empty --outfile=dist/prerender.mjs && node dist/prerender.mjs",
+    "seo:set-origin": "node scripts/set-origin.mjs",
+    "preview": "node scripts/preview-server.mjs dist/site"
+  },
+  "dependencies": {
+    "@radix-ui/react-dialog": "1.3.6",
+    "lucide-react": "0.577.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3",
+    "vite": "8.4.4"
+  }
+}

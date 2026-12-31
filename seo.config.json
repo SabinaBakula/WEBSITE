@@ -1,0 +1,83 @@
+{
+  "origin": "",
+  "siteName": "TechDocs",
+  "language": "en",
+  "locale": "en_GB",
+  "socialImage": {
+    "path": "/images/social-preview.jpg",
+    "width": 1200,
+    "height": 630,
+    "alt": "Warm terracotta architectural forms representing clear technical documentation for people"
+  },
+  "pages": {
+    "/": {
+      "title": "Human-first Technical Documentation & Content | TechDocs",
+      "description": "TechDocs creates clear user manuals, reference guides and technical content, with practical AI process documentation and company policies by Sabina Bakula.",
+      "keywords": [
+        "technical writing",
+        "technical documentation",
+        "AI process documentation",
+        "company policies",
+        "Sabina Bakula",
+        "TechDocs"
+      ],
+      "index": true
+    },
+    "/company-policies": {
+      "title": "Practical Company Policies & Cybersecurity | TechDocs",
+      "description": "Document company policies, responsible AI use and cybersecurity procedures with your specialists. Define ownership, everyday guidance and policy review.",
+      "keywords": [
+        "company policies",
+        "cybersecurity documentation",
+        "responsible AI",
+        "standard operating procedures",
+        "policy writing",
+        "TechDocs"
+      ],
+      "index": true
+    },
+    "/thank-you": {
+      "title": "Contact Form Return & Email Follow-up | TechDocs",
+      "description": "Contact form return information for TechDocs. Email Sabina Bakula directly if FormSubmit is unavailable or the status of your inquiry is uncertain.",
+      "keywords": [
+        "TechDocs contact",
+        "Sabina Bakula",
+        "email inquiry"
+      ],
+      "index": false
+    },
+    "/404": {
+      "title": "Page Not Found | TechDocs Classic Edition",
+      "description": "This TechDocs page is not available. Return home for human-first technical documentation, AI process support and practical company policies.",
+      "keywords": [
+        "TechDocs",
+        "technical documentation",
+        "page not found"
+      ],
+      "index": false
+    }
+  },
+  "structuredData": {
+    "organization": {
+      "name": "TechDocs",
+      "email": "sabina.bakula@gmail.com",
+      "slogan": "Made by Humans for Humans"
+    },
+    "person": {
+      "name": "Sabina Bakula",
+      "jobTitle": "Technical writer",
+      "email": "sabina.bakula@gmail.com"
+    },
+    "catalogName": "Technical documentation, AI process documentation and company policies",
+    "additionalServices": [
+      {
+        "title": "AI & Processes",
+        "description": "Business process documentation and organisational readiness for responsible AI adoption. Technical implementation is coordinated with the client's team or chosen provider."
+      },
+      {
+        "title": "Company Policies & Cybersecurity",
+        "description": "Policy writing, process documentation and organisational guidance, developed with the client's subject-matter experts."
+      }
+    ]
+  }
+}
