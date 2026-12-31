@@ -1,0 +1,177 @@
+.references-section {
+  padding-block: 86px 94px;
+  background: #f4eee5;
+  border-top: 1px solid #e9e0d5;
+  border-bottom: 1px solid #e9e0d5;
+}
+
+.references-heading {
+  margin-bottom: 36px;
+}
+
+.references-heading .eyebrow {
+  margin-bottom: 17px;
+}
+
+.references-heading h2 {
+  font-size: 52px;
+  line-height: 1.04;
+}
+
+.references-heading > p {
+  max-width: 340px;
+}
+
+.references-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.reference-card {
+  min-width: 0;
+  min-height: 284px;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 25px 20px;
+  background: #fbf8f3;
+  border: 1px solid #e2d6c9;
+  border-radius: 6px;
+  transition: border-color .2s, background .2s, transform .2s;
+}
+
+.reference-card:hover {
+  border-color: #cda58a;
+  background: #fffdf9;
+  transform: translateY(-2px);
+}
+
+.reference-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 27px;
+}
+
+.reference-category {
+  color: #a24c35;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.15px;
+  text-transform: uppercase;
+}
+
+.reference-index {
+  color: #ad9b89;
+  font-size: 11px;
+  letter-spacing: .7px;
+}
+
+.reference-card h3 {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.13;
+  letter-spacing: -.35px;
+}
+
+.reference-client {
+  margin-top: 9px;
+  color: #9a7d68;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.reference-summary {
+  max-width: 310px;
+  margin-top: 16px;
+  color: #76695f;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.reference-card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 21px;
+}
+
+.reference-placeholder {
+  color: #a08d7b;
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.reference-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #a24c35;
+  font-size: 11px;
+  font-weight: 550;
+  border-bottom: 1px solid #cfbdb0;
+  padding-block: 4px;
+}
+
+.reference-link:hover {
+  color: #7f3525;
+}
+
+@media (max-width: 959px) {
+  .references-section {
+    padding-block: 66px 72px;
+  }
+
+  .references-heading h2 {
+    font-size: 44px;
+  }
+
+  .references-grid {
+    gap: 12px;
+  }
+
+  .reference-card {
+    padding: 22px 19px 18px;
+  }
+
+  .reference-card h3 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 699px) {
+  .references-section {
+    padding-block: 57px 62px;
+  }
+
+  .references-heading {
+    margin-bottom: 27px;
+  }
+
+  .references-heading h2 {
+    font-size: 43px;
+  }
+
+  .references-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .reference-card {
+    min-height: 252px;
+    padding: 23px 22px 19px;
+  }
+
+  .reference-card-top {
+    margin-bottom: 21px;
+  }
+
+  .reference-card h3 {
+    font-size: 29px;
+  }
+}

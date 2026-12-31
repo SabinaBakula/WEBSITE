@@ -1,0 +1,17 @@
+.dialog-overlay { position:fixed; inset:0; z-index:50; background:rgb(0 0 0 / 50%); }
+.dialog-content { position:fixed; top:50%; left:50%; z-index:51; transform:translate(-50%,-50%); width:calc(100% - 32px); max-width:570px; max-height:90dvh; overflow-y:auto; overscroll-behavior:contain; color:var(--foreground); background:var(--background); border:1px solid #e2d5c6; border-radius:10px; padding:32px; box-shadow:0 20px 40px rgb(54 44 37 / 16%); }
+.dialog-close { position:absolute; top:16px; right:16px; width:32px; height:32px; display:grid; place-items:center; background:transparent; border-radius:4px; opacity:.7; }
+.dialog-close:hover { opacity:1; background:#f0e9e1; }
+.dialog-content .eyebrow { padding-right:36px; }
+.dialog-content .dialog-title { padding-right:20px; }
+.animate-spin { animation:dialog-spin 1s linear infinite; }
+@keyframes dialog-spin { to { transform:rotate(360deg); } }
+button:disabled { cursor:wait; opacity:.7; }
+.service-detail-list { padding-left:20px; margin:20px 0; color:#6f6055; font-size:12px; line-height:1.8; }
+.service-detail-list li { margin-top:6px; }
+.service-detail-actions { display:flex; align-items:center; gap:18px; flex-wrap:wrap; }
+.reference-logo { width:100px; max-height:60px; object-fit:contain; margin-bottom:18px; }
+.reference-card blockquote { margin-inline:0; }
+@media (max-width:699px) { .dialog-content { padding:27px 22px; } }
+@media (max-height:600px) { .dialog-content { top:12px; transform:translateX(-50%); max-height:calc(100dvh - 24px); } }
+@media (prefers-reduced-motion:reduce) { .animate-spin { animation:none; } }
