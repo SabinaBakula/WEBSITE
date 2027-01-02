@@ -36,6 +36,10 @@ jobs:
         env:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
         run: |
+          # Pages reports HTTP while its certificate is pending; canonical URLs remain HTTPS.
+          # This changes build metadata only and does not provision or bypass TLS.
+          export SITE_URL="${SITE_URL/#http:/https:}"
+          node scripts/verify-pages-workflow.mjs
           pnpm build
           node scripts/verify-pages.mjs
       - uses: actions/upload-pages-artifact@v4
