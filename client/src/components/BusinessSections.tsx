@@ -8,7 +8,12 @@ export function IntroductionVideo() {
       <div className="introduction-copy">
         <span className="eyebrow">THE HUMAN BEHIND TECHDOCS</span>
         <h2 id="introduction-title">Meet Sabina.<br /><em>Let’s make it clear.</em></h2>
-        <p>Behind every useful document is a person who asks the right questions. I’m Sabina Bakula. I help turn complex knowledge into clear documentation, practical processes, and content people understand.</p>
+        <p><strong>Bridging Technology, Languages and Human Understanding</strong></p>
+        <p>With an academic background in Physics, research experience in Surface Physics, studies in Visual Communications, and a strong passion for languages, I have always been drawn to exploring the world from different perspectives.</p>
+        <p>I decided to bring these three passions together – <strong>Technology, Languages and Multimedia</strong> – and turn them into my professional mission: becoming a Technical Writer who goes beyond simply documenting technology.</p>
+        <p>What makes me unique? My interdisciplinary mindset.</p>
+        <p>By combining analytical thinking, linguistic precision and visual communication skills, I act as a bridge between complex technical concepts and the people who need to understand them. I translate technical complexity into clear, meaningful and accessible content, always keeping the target audience in mind.</p>
+        <p>Because great technical writing is not just about explaining how technology works. It's about making technology understandable.</p>
         <div className="video-label"><Play size={14} /> A short personal introduction <span>0:44</span></div>
       </div>
       <div className="video-frame">

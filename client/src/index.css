@@ -172,6 +172,12 @@ h1 { font-size: clamp(66px,6.3vw,87px); line-height: .98; letter-spacing: -2.6px
 .contact-form textarea { resize: vertical; }
 .form-note { font-size: 10px; line-height: 1.7; color: #a08a75; }
 .form-submit { width: 100%; justify-content: space-between; }
+.form-error { padding: 12px; border: 1px solid #e4c7ba; border-radius: 4px; background: #f9ece4; color: #a33527; font-size: 11px; line-height: 1.7; }
+.contact-success-message { margin-top: 16px; font-size: 12px; line-height: 1.85; color: #75685f; }
+.contact-form :disabled { opacity: .7; cursor: wait; }
+.contact-spinner { animation: contact-spin 1s linear infinite; }
+@keyframes contact-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .contact-spinner { animation: none; } }
 .draft-panel { margin-top: 25px; }
 .draft-heading { display: flex; align-items: center; gap: 10px; color: #a44b32; font-size: 12px; font-weight: 550; }
 .draft-subject { font-size: 12px; font-weight: 600; margin-top: 16px; }

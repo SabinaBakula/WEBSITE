@@ -2,7 +2,7 @@ export const site = {
   brand: "TechDocs",
   descriptor: "TECHNICAL DOCUMENTATION & CONTENT",
   slogan: "Made by Humans for Humans",
-  email: "sabina.bakula@gmail.com",
+  email: "info@tech-docs-pro.com",
   phone: "",
   location: "Based in Slovenia. Working everywhere.",
   contactConfigured: true,

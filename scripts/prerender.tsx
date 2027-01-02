@@ -138,7 +138,7 @@ for (const route of routes) {
   const relativeBase = route.filename.includes("/") ? "../" : "./";
   const publicBase = configuredBase || relativeBase;
   html = html.replace('data-base-path="/"', `data-base-path="${escapeHtml(configuredBase || "auto")}"`)
-    .replace(/\b(href|src|poster)="\.?\/(?!\/)([^"]*)"/g, (_match, attribute, value) => `${attribute}="${escapeHtml(publicBase)}${value}"`);
+    .replace(/\b(href|src|poster)="\.?\/(?!\/|manus-storage\/)([^"]*)"/g, (_match, attribute, value) => `${attribute}="${escapeHtml(publicBase)}${value}"`);
   const destination = path.join(output, route.filename);
   await mkdir(path.dirname(destination), { recursive: true });
   await writeFile(destination, html, "utf8");
@@ -160,6 +160,6 @@ await writeFile(path.join(output, ".nojekyll"), "", "utf8");
 
 await writeFile(path.join(output, "_redirects"), `# Cloudflare Pages / Netlify: known document rewrites only.\n/company-policies /company-policies/index.html 200\n/company-policies/ /company-policies/index.html 200\n/thank-you /thank-you/index.html 200\n/thank-you/ /thank-you/index.html 200\n# The top-level 404.html supplies the real 404 response for all unmatched paths.\n# No wildcard rewrite, no SPA fallback, and no unsupported Cloudflare 404 rule.\n`, "utf8");
 await writeFile(path.join(output, "_headers"), `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/fonts/*\n  Cache-Control: public, max-age=604800\n/images/*\n  Cache-Control: public, max-age=86400\n/media/*\n  Cache-Control: public, max-age=604800\n/thank-you\n  X-Robots-Tag: noindex, follow\n/thank-you/*\n  X-Robots-Tag: noindex, follow\n/404.html\n  X-Robots-Tag: noindex, follow\n/404\n  X-Robots-Tag: noindex, follow\n`, "utf8");
-// No restrictive CSP: the user's native form POST and FormSubmit spam protection must work.
+// No restrictive CSP: the client-side Web3Forms request must remain available on supported static hosts.
 await writeFile(path.join(output, ".htaccess"), `ErrorDocument 404 /404.html\n<IfModule mod_negotiation.c>\n  Options -MultiViews\n</IfModule>\n<IfModule mod_rewrite.c>\n  RewriteEngine On\n  RewriteRule ^company-policies/?$ company-policies/index.html [END]\n  RewriteRule ^thank-you/?$ thank-you/index.html [END]\n  RewriteRule ^404/?$ - [R=404,L]\n  RewriteCond %{REQUEST_FILENAME} !-f\n  RewriteCond %{REQUEST_FILENAME} !-d\n  RewriteRule ^ - [R=404,L]\n</IfModule>\n<IfModule mod_headers.c>\n  Header always set X-Content-Type-Options "nosniff"\n  Header always set Referrer-Policy "strict-origin-when-cross-origin"\n  Header always set X-Frame-Options "SAMEORIGIN"\n</IfModule>\n`, "utf8");
 console.log(`Static classic edition ready in ${output}. No domain was bought, connected or published.`);

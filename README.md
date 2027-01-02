@@ -55,9 +55,11 @@ To ne spremeni strani v SEO/AEO-agencijo in ne zagotavlja indeksiranja, uvrstitv
 
 ## Kontaktni obrazec
 
-Ohranjen je izvirni **FormSubmit** za `sabina.bakula@gmail.com` in e-poštni fallback. Obiskovalec pri pošiljanju nadaljuje k ponudniku. Aktivacija e-poštnega naslova in dejanska dostava še nista potrjeni; preverite ju po objavi. Med pripravo paketa ni bilo poslano testno sporočilo.
+Obrazec uporablja **Web3Forms** in javni, izključno pošiljanju namenjeni Access Key, ki ga je posredovala uporabnica. JSON se pošlje iz brskalnika brez preusmeritve ali lastnega strežnika, zato je rešitev primerna tudi za GitHub Pages. Javni poslovni kontakt in e-poštni osnutek uporabljata `info@tech-docs-pro.com`. Dejanskega prejemnika določa **Recipient Emails** v nastavitvah obstoječega obrazca Web3Forms, kjer je uporabnica izbrala poslovni naslov; ključ ostaja isti. Sprememba prikazanega naslova v kodi sama ne preusmeri dostave. Pravilen prejem se potrdi z dejanskim testom v poslovnem nabiralniku. Uspeh na strani pomeni pritrdilni odgovor ponudnika, ne dokaza dostave v inbox.
 
-»Prepare email fallback« pripravi osnutek. Obiskovalec ga pregleda in sam pošlje v e-poštnem programu ali kopira. Povratna stran `thank-you/` ni dokaz dostave. Pred javno objavo preverite obvestila o zasebnosti in uporabo zunanjih ponudnikov.
+Ohranjeni so validacija, soglasje, honeypot in e-poštni fallback. Napaka ali 25-sekundna časovna omejitev ohrani vnose; samodejnih ponovitev ni. »Prepare email fallback« pripravi osnutek, ki ga obiskovalec sam pošlje. Povratna stran `thank-you/` ostane združljiva s starimi povezavami, ne uporablja pa se kot lažna potrditev. Funkcionalne teste brez resničnega pošiljanja zaženete z `node scripts/verify-contact.mjs`; po gradnji dodajte `--built`.
+
+Web3Forms privzeto hrani oddaje tri leta. Lastnica lahko v nastavitvah obrazca zmanjša obdobje (po trenutni dokumentaciji do sedem dni); do dejanske spremembe obvestilo o zasebnosti navaja privzeto obdobje. Ponudnik lahko obdeluje tudi tehnične metapodatke in podatke zunaj EU. Preverite [Web3Forms Privacy Policy](https://web3forms.com/privacy), [DPA](https://web3forms.com/dpa) in svojo poslovno politiko zasebnosti. Javni ključ ni zasebni ključ za dostop do računa ali zgodovine oddaj.
 
 ## Preverjanje po objavi
 

@@ -13,6 +13,7 @@ for (const page of pages) {
   assert(html.includes('TechDocs'), `${page}: original brand`);
   assert(!html.includes('VIDNO'), `${page}: no wrong brand`);
   assert(!html.includes('<!--app-html-->'), `${page}: rendered body`);
+  assert(!html.includes('sabina.bakula@gmail.com'), `${page}: personal Gmail is not a public contact`);
   assert.equal((html.match(/<h1\b/g) || []).length, 1, `${page}: one h1`);
   for (const match of html.matchAll(/\b(?:src|href|poster)="([^"#]+)"/g)) {
     const value = match[1];
@@ -25,8 +26,11 @@ for (const page of pages) {
   if (page === 'index.html') {
     assert(html.includes('Made by Humans'));
     assert(html.includes('Technical writing. Clear documentation. Useful content.'));
-    assert(html.includes('sabina.bakula@gmail.com'));
+    assert(html.includes('mailto:info@tech-docs-pro.com'), `${page}: business email link`);
     const json = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    for (const type of ['Organization', 'Person']) {
+      assert.equal(json['@graph'].find(item => item['@type'] === type).email, 'info@tech-docs-pro.com', `${type}: business contact metadata`);
+    }
     const faq = json['@graph'].find(item => item['@type'] === 'FAQPage');
     assert.equal(faq.mainEntity.length, 6);
     assert(json['@graph'].some(item => item['@type'] === 'WebSite'));

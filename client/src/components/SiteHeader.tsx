@@ -14,6 +14,8 @@ const links = [
   { href: "/#services", label: "Documentation" },
   { href: "/#ai-implementation", label: "AI & Processes" },
   { href: "/company-policies", label: "Policies & Cybersecurity" },
+  { href: "/#podcast-episodes", label: "Podcasts" },
+  { href: "/#references", label: "References" },
   { href: "/#meet-sabina", label: "Meet Sabina" },
   { href: "/#contact", label: "Contact" },
 ];

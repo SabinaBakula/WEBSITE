@@ -38,7 +38,7 @@
     },
     "/thank-you": {
       "title": "Contact Form Return & Email Follow-up | TechDocs",
-      "description": "Contact form return information for TechDocs. Email Sabina Bakula directly if FormSubmit is unavailable or the status of your inquiry is uncertain.",
+      "description": "Contact form return information for TechDocs. Email Sabina Bakula directly if the contact service is unavailable or the status of your inquiry is uncertain.",
       "keywords": [
         "TechDocs contact",
         "Sabina Bakula",
@@ -60,13 +60,13 @@
   "structuredData": {
     "organization": {
       "name": "TechDocs",
-      "email": "sabina.bakula@gmail.com",
+      "email": "info@tech-docs-pro.com",
       "slogan": "Made by Humans for Humans"
     },
     "person": {
       "name": "Sabina Bakula",
       "jobTitle": "Technical writer",
-      "email": "sabina.bakula@gmail.com"
+      "email": "info@tech-docs-pro.com"
     },
     "catalogName": "Technical documentation, AI process documentation and company policies",
     "additionalServices": [

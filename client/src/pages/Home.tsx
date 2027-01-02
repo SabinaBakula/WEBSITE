@@ -14,6 +14,7 @@ import ContactDialog from "@/components/ContactDialog";
 import DocumentationServices from "@/components/DocumentationServices";
 import { IntroductionVideo, AIImplementation } from "@/components/BusinessSections";
 import ReferencesSection from "@/components/ReferencesSection";
+import PodcastEpisodes from "@/components/PodcastEpisodes";
 import { clientReferences } from "@/data/client-references";
 import {
   Dialog,
@@ -114,7 +115,7 @@ export default function Home() {
               <Plus />
               <a href="#presentations">Presentations</a>
               <Plus />
-              <a href="#podcasts">Audio</a>
+              <a href="#podcast-episodes">Audio</a>
               <Plus />
               <a href="#video-tutorials">Video</a>
             </div>
@@ -158,6 +159,7 @@ export default function Home() {
         <IntroductionVideo />
         <AIImplementation onContact={openContact} />
         <DocumentationServices onContact={openContact} />
+        <PodcastEpisodes />
 
         <section
           className="approach-section page-width"
@@ -296,6 +298,7 @@ export default function Home() {
               <span className="footer-label">EXPLORE</span>
               <a href="#services">Our services</a>
               <a href="#approach">Our approach</a>
+              <a href="#podcast-episodes">Podcast episodes</a>
               {clientReferences.length > 0 && <a href="#references">References</a>}
               <a href="#faq">Questions</a>
               <a href="#ai-implementation">AI &amp; Processes</a>
@@ -344,13 +347,18 @@ export default function Home() {
           <DialogTitle className="dialog-title">Your privacy.</DialogTitle>
           <DialogDescription className="dialog-description">
             The contact form sends your name, email address, selected topic and message
-            to FormSubmit, which forwards your inquiry to Sabina Bakula at {site.email}.
+            to Web3Forms, which forwards your inquiry to Sabina Bakula at {site.email} through Gmail.
             These details are used to respond to your inquiry, not to subscribe you to marketing.
-            FormSubmit states that it retains submissions for 30 days. Please do not include
+            Web3Forms stores submissions for three years by default; the website owner can
+            change that period in the form settings. It may also process technical details such as
+            your IP address, browser and referring page. Its processing, storage and international
+            transfers are described in the{" "}
+            <a href="https://web3forms.com/privacy" target="_blank" rel="noopener noreferrer">Web3Forms Privacy Policy</a>.
+            {" "}Please do not include
             confidential business information, passwords, or sensitive personal data.
             You can also contact Sabina directly by email. The email fallback prepares a draft
             on your device; you review and send it yourself. To ask about your information,
-            write to {site.email}. The video plays from local website media only when requested.
+            write to {site.email}. The introduction and podcast videos play from website media only when requested.
             Fonts are served locally. The hosting provider may process technical connection
             information under its own policy. Review these service providers and complete the business
             privacy policy before public launch.

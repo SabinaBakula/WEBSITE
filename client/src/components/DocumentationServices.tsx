@@ -88,6 +88,7 @@ export default function DocumentationServices({
                   <h2 id={`${service.id}-title`}>{service.title}</h2>
                   <p className="documentation-lead">{service.description}</p>
                   <p className="documentation-detail">{service.detail}</p>
+                  {service.id === "podcasts" && <a className="text-link" href="#podcast-episodes">Listen to podcast episodes <ArrowDown size={17} /></a>}
                   <button className="text-link service-detail-button" onClick={() => setSelectedService(service)} aria-label={`Read ${service.title.toLowerCase()} service details`}>Read service details <ArrowUpRight size={17} /></button>
                   <button
                     className="text-link"
